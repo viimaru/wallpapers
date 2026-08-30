@@ -1,12 +1,14 @@
 # My Wallpapers Collection
 
-A curated collection of wallpapers categorized into General, Gruvbox, and One Dark themes. Below are previews of all the wallpapers available in this repository.
+A curated collection of wallpapers categorized into General, Everforest, Gruvbox, One Dark, and Red themes. Below are previews of all the wallpapers available in this repository.
 
 ## Categories
 
 - [General](#general)
+- [Everforest](#everforest)
 - [Gruvbox](#gruvbox)
-- [One Dark](#one-dark)
+- [One Dark](#onedark)
+- [Red](#red)
 
 ## General
 
@@ -365,6 +367,29 @@ A curated collection of wallpapers categorized into General, Gruvbox, and One Da
   </tr>
 </table>
 
+### Latest additions
+
+| | | |
+|:---:|:---:|:---:|
+| <a href="general/38965.png"><img src="general/38965.png" width="250" alt="38965.png" /></a><br /><code>38965.png</code> | <a href="general/wallhaven-5g1pm8.png"><img src="general/wallhaven-5g1pm8.png" width="250" alt="wallhaven-5g1pm8.png" /></a><br /><code>wallhaven-5g1pm8.png</code> | <a href="general/wallhaven-5ymy19.jpg"><img src="general/wallhaven-5ymy19.jpg" width="250" alt="wallhaven-5ymy19.jpg" /></a><br /><code>wallhaven-5ymy19.jpg</code> |
+| <a href="general/wallhaven-7pg1m9.jpg"><img src="general/wallhaven-7pg1m9.jpg" width="250" alt="wallhaven-7pg1m9.jpg" /></a><br /><code>wallhaven-7pg1m9.jpg</code> | <a href="general/wallhaven-k81wg7.jpg"><img src="general/wallhaven-k81wg7.jpg" width="250" alt="wallhaven-k81wg7.jpg" /></a><br /><code>wallhaven-k81wg7.jpg</code> | <a href="general/wallhaven-k82p6d.png"><img src="general/wallhaven-k82p6d.png" width="250" alt="wallhaven-k82p6d.png" /></a><br /><code>wallhaven-k82p6d.png</code> |
+| <a href="general/wallhaven-qrl18l.png"><img src="general/wallhaven-qrl18l.png" width="250" alt="wallhaven-qrl18l.png" /></a><br /><code>wallhaven-qrl18l.png</code> | <a href="general/wallhaven-qz93rr.jpg"><img src="general/wallhaven-qz93rr.jpg" width="250" alt="wallhaven-qz93rr.jpg" /></a><br /><code>wallhaven-qz93rr.jpg</code> | <a href="general/wallhaven-rqqj61.jpg"><img src="general/wallhaven-rqqj61.jpg" width="250" alt="wallhaven-rqqj61.jpg" /></a><br /><code>wallhaven-rqqj61.jpg</code> |
+| <a href="general/wallhaven-w5m2rr.png"><img src="general/wallhaven-w5m2rr.png" width="250" alt="wallhaven-w5m2rr.png" /></a><br /><code>wallhaven-w5m2rr.png</code> | <a href="general/wallhaven-wev19r.png"><img src="general/wallhaven-wev19r.png" width="250" alt="wallhaven-wev19r.png" /></a><br /><code>wallhaven-wev19r.png</code> | <a href="general/wallhaven-yx3plx.jpg"><img src="general/wallhaven-yx3plx.jpg" width="250" alt="wallhaven-yx3plx.jpg" /></a><br /><code>wallhaven-yx3plx.jpg</code> |
+
+## Everforest
+
+| | | |
+|:---:|:---:|:---:|
+| <a href="everforest/13977451.png"><img src="everforest/13977451.png" width="250" alt="13977451.png" /></a><br /><code>13977451.png</code> | <a href="everforest/abandoned_buildings_2.png"><img src="everforest/abandoned_buildings_2.png" width="250" alt="abandoned_buildings_2.png" /></a><br /><code>abandoned_buildings_2.png</code> | <a href="everforest/car_rain.png"><img src="everforest/car_rain.png" width="250" alt="car_rain.png" /></a><br /><code>car_rain.png</code> |
+| <a href="everforest/circuit_1.png"><img src="everforest/circuit_1.png" width="250" alt="circuit_1.png" /></a><br /><code>circuit_1.png</code> | <a href="everforest/earthmover.png"><img src="everforest/earthmover.png" width="250" alt="earthmover.png" /></a><br /><code>earthmover.png</code> | <a href="everforest/flowers.png"><img src="everforest/flowers.png" width="250" alt="flowers.png" /></a><br /><code>flowers.png</code> |
+| <a href="everforest/fog_forest_1.png"><img src="everforest/fog_forest_1.png" width="250" alt="fog_forest_1.png" /></a><br /><code>fog_forest_1.png</code> | <a href="everforest/fog_forest_alt_1.png"><img src="everforest/fog_forest_alt_1.png" width="250" alt="fog_forest_alt_1.png" /></a><br /><code>fog_forest_alt_1.png</code> | <a href="everforest/fog_forest_bg_1.png"><img src="everforest/fog_forest_bg_1.png" width="250" alt="fog_forest_bg_1.png" /></a><br /><code>fog_forest_bg_1.png</code> |
+| <a href="everforest/fog_forest_portrait_1.png"><img src="everforest/fog_forest_portrait_1.png" width="250" alt="fog_forest_portrait_1.png" /></a><br /><code>fog_forest_portrait_1.png</code> | <a href="everforest/foggy_valley_1.png"><img src="everforest/foggy_valley_1.png" width="250" alt="foggy_valley_1.png" /></a><br /><code>foggy_valley_1.png</code> | <a href="everforest/futuristic_teal.png"><img src="everforest/futuristic_teal.png" width="250" alt="futuristic_teal.png" /></a><br /><code>futuristic_teal.png</code> |
+| <a href="everforest/green_forest_1.png"><img src="everforest/green_forest_1.png" width="250" alt="green_forest_1.png" /></a><br /><code>green_forest_1.png</code> | <a href="everforest/japanese_pedestrian_street.png"><img src="everforest/japanese_pedestrian_street.png" width="250" alt="japanese_pedestrian_street.png" /></a><br /><code>japanese_pedestrian_street.png</code> | <a href="everforest/japanese_store.jpg"><img src="everforest/japanese_store.jpg" width="250" alt="japanese_store.jpg" /></a><br /><code>japanese_store.jpg</code> |
+| <a href="everforest/japanese_street_shop.png"><img src="everforest/japanese_street_shop.png" width="250" alt="japanese_street_shop.png" /></a><br /><code>japanese_street_shop.png</code> | <a href="everforest/megacity_1.png"><img src="everforest/megacity_1.png" width="250" alt="megacity_1.png" /></a><br /><code>megacity_1.png</code> | <a href="everforest/ocean_front_1.png"><img src="everforest/ocean_front_1.png" width="250" alt="ocean_front_1.png" /></a><br /><code>ocean_front_1.png</code> |
+| <a href="everforest/polyscape_1.png"><img src="everforest/polyscape_1.png" width="250" alt="polyscape_1.png" /></a><br /><code>polyscape_1.png</code> | <a href="everforest/rock_1.png"><img src="everforest/rock_1.png" width="250" alt="rock_1.png" /></a><br /><code>rock_1.png</code> | <a href="everforest/rocky_beach_1.png"><img src="everforest/rocky_beach_1.png" width="250" alt="rocky_beach_1.png" /></a><br /><code>rocky_beach_1.png</code> |
+| <a href="everforest/rocks_1.png"><img src="everforest/rocks_1.png" width="250" alt="rocks_1.png" /></a><br /><code>rocks_1.png</code> | <a href="everforest/streetlights_2.png"><img src="everforest/streetlights_2.png" width="250" alt="streetlights_2.png" /></a><br /><code>streetlights_2.png</code> | <a href="everforest/v1.png"><img src="everforest/v1.png" width="250" alt="v1.png" /></a><br /><code>v1.png</code> |
+| <a href="everforest/waterfall_1.png"><img src="everforest/waterfall_1.png" width="250" alt="waterfall_1.png" /></a><br /><code>waterfall_1.png</code> | <a href="everforest/waves_1.png"><img src="everforest/waves_1.png" width="250" alt="waves_1.png" /></a><br /><code>waves_1.png</code> | |
+
 ## Gruvbox
 
 <table>
@@ -541,6 +566,15 @@ A curated collection of wallpapers categorized into General, Gruvbox, and One Da
     <td></td>
   </tr>
 </table>
+
+## Red
+
+| | | |
+|:---:|:---:|:---:|
+| <a href="red/122857414_p0.jpg"><img src="red/122857414_p0.jpg" width="250" alt="122857414_p0.jpg" /></a><br /><code>122857414_p0.jpg</code> | <a href="red/Anime-Girl-with-Glasses-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girl-with-Glasses-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girl with Glasses" /></a><br /><code>Anime-Girl-with-Glasses-4K-Desktop-Wallpaper-1536x864.jpg</code> | <a href="red/Anime-Girl-with-Glasses-4K-Laptop-Background-1536x864.jpg"><img src="red/Anime-Girl-with-Glasses-4K-Laptop-Background-1536x864.jpg" width="250" alt="Anime Girl with Glasses Laptop Background" /></a><br /><code>Anime-Girl-with-Glasses-4K-Laptop-Background-1536x864.jpg</code> |
+| <a href="red/Anime-Girlies-Close-Up-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-Close-Up-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies Close Up" /></a><br /><code>Anime-Girlies-Close-Up-4K-Desktop-Wallpaper-1536x864.jpg</code> | <a href="red/Anime-Girlies-Goth-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-Goth-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies Goth" /></a><br /><code>Anime-Girlies-Goth-4K-Desktop-Wallpaper-1536x864.jpg</code> | <a href="red/Anime-Girlies-Horn-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-Horn-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies Horn" /></a><br /><code>Anime-Girlies-Horn-Wallpaper-1536x864.jpg</code> |
+| <a href="red/Anime-Girlies-Nun-with-Gun-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-Nun-with-Gun-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies Nun with Gun" /></a><br /><code>Anime-Girlies-Nun-with-Gun-4K-Desktop-Wallpaper-1536x864.jpg</code> | <a href="red/Anime-Girlies-Vampire-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-Vampire-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies Vampire" /></a><br /><code>Anime-Girlies-Vampire-4K-Desktop-Wallpaper-1536x864.jpg</code> | <a href="red/Anime-Girlies-with-Glasses-Demon-Horn-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-with-Glasses-Demon-Horn-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies with Glasses and Demon Horn" /></a><br /><code>Anime-Girlies-with-Glasses-Demon-Horn-4K-Desktop-Wallpaper-1536x864.jpg</code> |
+| <a href="red/Anime-Girlies-with-Red-Eyes-4K-Desktop-Wallpaper-1536x864.jpg"><img src="red/Anime-Girlies-with-Red-Eyes-4K-Desktop-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies with Red Eyes" /></a><br /><code>Anime-Girlies-with-Red-Eyes-4K-Desktop-Wallpaper-1536x864.jpg</code> | <a href="red/red/Anime-Girlies-Smoking-Wallpaper-1536x864.jpg"><img src="red/red/Anime-Girlies-Smoking-Wallpaper-1536x864.jpg" width="250" alt="Anime Girlies Smoking" /></a><br /><code>Anime-Girlies-Smoking-Wallpaper-1536x864.jpg</code> | |
 
 ## Onedark
 
